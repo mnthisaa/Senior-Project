@@ -1,0 +1,24 @@
+/* สไตล์ร่วมของหน้าผู้ดูแลทุกหน้า */
+.cg { position: relative; max-width: 390px; min-height: 100vh; margin: 0 auto; box-sizing: border-box; padding: 20px 20px 24px; display: flex; flex-direction: column; gap: 14px; background: #F6F7F3; color: #1C2421; font-family: 'Noto Sans Thai Looped', sans-serif; }
+.cg.has-nav { padding-bottom: 96px; }
+.cg a { color: #1C2421; text-decoration: none; }
+.cg button { font-family: inherit; color: #1C2421; cursor: pointer; }
+.cg-top { display: flex; align-items: center; gap: 12px; }
+.cg-back { width: 44px; height: 44px; flex-shrink: 0; box-sizing: border-box; border: 2px solid #1C2421; border-radius: 22px; display: flex; align-items: center; justify-content: center; background: none; padding: 0; }
+.cg h1 { flex: 1; margin: 0; font: 700 22px/1.4 'Noto Serif Thai', serif; }
+.cg h2 { margin: 0; font: 700 19px/1.4 'Noto Serif Thai', serif; }
+.cg-sub { font-size: 15px; color: #6B7570; }
+.cg-row-head { display: flex; align-items: center; justify-content: space-between; }
+.cg-link { display: flex; align-items: center; gap: 4px; font-size: 15px; font-weight: 700; text-decoration: underline !important; }
+.cg-tabs { display: flex; gap: 6px; padding: 4px; border-radius: 16px; background: #ECEEEB; }
+.cg-tabs button { flex: 1; height: 40px; border: 0; border-radius: 12px; background: transparent; font-size: 15px; font-weight: 600; }
+.cg-tabs button.on { background: #FFFFFF; font-weight: 700; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.cg-empty { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 28px 16px; text-align: center; border: 1.5px dashed #C9CDC6; border-radius: 20px; }
+.cg-empty-icon { width: 64px; height: 64px; border-radius: 32px; background: #ECEEEB; display: flex; align-items: center; justify-content: center; }
+.cg-empty strong { font: 700 18px 'Noto Serif Thai', serif; }
+.cg-empty span { font-size: 15px; line-height: 1.5; color: #6B7570; }
+.cg-spacer { flex: 1; }
+.cg-cta { flex-shrink: 0; display: flex; align-items: center; justify-content: center; gap: 8px; height: 58px; border: 0; border-radius: 29px; background: #1C2421; color: #FFFFFF !important; font-size: 18px; font-weight: 700; }
+.cg-cta:disabled { opacity: .35; cursor: default; }
+.cg-outline { display: flex; align-items: center; justify-content: center; gap: 8px; height: 52px; border: 2px solid #1C2421; border-radius: 26px; background: none; font-size: 17px; font-weight: 700; }
+.cg-card { display: flex; flex-direction: column; gap: 10px; padding: 14px; background: #FFFFFF; border: 1px solid #141413; border-radius: 20px; }
